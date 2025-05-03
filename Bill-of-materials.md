@@ -1,0 +1,1 @@
+The following tables list the components required to assemble the 24-channel USB high voltage driver module. To reduce the PCB manufacturing cost and minimize board size, we utilize several surface-mounted parts in this module.
