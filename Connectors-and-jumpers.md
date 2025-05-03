@@ -1,4 +1,4 @@
-![Top side.](24-ch-relay-driver-kicad-brd.png)
+![Top side.](24-ch-relay-driver-kicad-brd-r2.png)
 
 - **JP203**: Choose the power source for this module according to the table provided below.
 
