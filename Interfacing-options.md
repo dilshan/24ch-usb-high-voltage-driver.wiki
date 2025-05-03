@@ -2,7 +2,7 @@ The output terminals of this module can tolerate a maximum of 45V with a continu
 
 ## Interface series of low current LEDs
 
-![LED interface](sample-driver-interface-sample1.png)
+![LED interface](sample-driver-interface-sample1-r2.png)
 
 If the voltage of the supply is 12V and two 2.2V LEDs are used, a 470Ω resistor is recommended.
 
