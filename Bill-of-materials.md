@@ -18,4 +18,6 @@ The following tables list the components required to assemble the 24-channel USB
 | U203                          | [STC15W204S](https://s.click.aliexpress.com/e/_oC6FfWp)                  | SMD SOP-16                    | 1   | www.stcmicro.com/datasheet/STC15F2K60S2-en.pdf                                                               |
 | U301,U302,U303                | [TPIC6B595DWR](https://s.click.aliexpress.com/e/_ooHKLPx)                | SMD SOP-20                    | 3   | https://www.ti.com/lit/gpn/tpic6b595                                                                         |
 
-In addition to the above list, a [2.54mm jumper](https://s.click.aliexpress.com/e/_oBYEP93) and a [USB to Type-C cable](https://s.click.aliexpress.com/e/_oC8m1wV) are required to set the power source mode and communicate with the host.
+- In addition to the above list, a [2.54mm jumper](https://s.click.aliexpress.com/e/_oBYEP93) and a [USB to Type-C cable](https://s.click.aliexpress.com/e/_oC8m1wV) are required to set the power source mode and communicate with the host terminal.
+
+- All resistors and capacitors are of the SMD 0603 package type.
