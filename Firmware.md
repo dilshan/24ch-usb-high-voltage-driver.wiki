@@ -18,7 +18,8 @@ To flash the MCU, clone the [*stcgal* repository](https://github.com/grigorig/st
 Follow these steps to flash the firmware:
 
 - Ensure that *JP201* (the jumper pads next to the STC15W201S MCU) is in the open position. By default, this jumper is open.
-[[jp201.jpg]]
+
+  [[jp201.jpg]]
 
 - Connect the module to your PC using a USB to Type-C data cable.
 
