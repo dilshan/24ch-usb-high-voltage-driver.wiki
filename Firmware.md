@@ -18,15 +18,18 @@ To flash the MCU, clone the [*stcgal* repository](https://github.com/grigorig/st
 Follow these steps to flash the firmware:
 
 - Ensure that *JP201* (the jumper pads next to the STC15W201S MCU) is in the open position. By default, this jumper is open.
-
 [[jp201.jpg]]
 
 - Connect the module to your PC using a USB to Type-C data cable.
+
 - Apply 5V power to the module.
+
 - Run `lsusb` to ensure that CH340N is detected by the operating system. Use the `dmesg` command to find the path to the serial interface. The [Makefile](https://github.com/dilshan/24ch-usb-high-voltage-driver/blob/main/firmware/Makefile) assumes the module is mapped to `/dev/ttyUSB0`; if it is not, update the `FLASHDEV` variable in the Makefile with the correct path.
 [[ch340-lsusb.png]]
+
 - Type `make flash` in your build environment. If everything is set up correctly, the programmer will be ready for the next power cycle of the STC15W201S MCU.
 [[stcgal-wait-pwrcycle.png]]
+
 - Short the JP201 jumper using a metal tweezers or screwdriver, and **hold it** until stcgal uploads the entire firmware to the device.
 [[stcgal-full.png]]
 
