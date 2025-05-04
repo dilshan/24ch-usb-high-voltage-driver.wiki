@@ -23,7 +23,7 @@ Follow these steps to flash the firmware:
 
 - Connect the module to your PC using a USB to Type-C data cable.
 
-- Make sure that [JP203](Connectors-and-jumpers.md) is set to external power mode and apply 5V power to the module.
+- Make sure that [JP203](Connectors-and-jumpers) is set to external power mode and apply 5V power to the module.
 
 - Run `lsusb` to ensure that CH340N is detected by the operating system. Use the `dmesg` command to find the path to the serial interface. The [Makefile](https://github.com/dilshan/24ch-usb-high-voltage-driver/blob/main/firmware/Makefile) assumes the module is mapped to `/dev/ttyUSB0`; if it is not, update the `FLASHDEV` variable in the Makefile with the correct path.
 [[ch340-lsusb.png]]
