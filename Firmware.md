@@ -25,7 +25,7 @@ Follow these steps to flash the firmware:
 
 - Make sure that [JP203](Connectors-and-jumpers) is set to external power mode and apply 5V power to the module.
 
-- Run `lsusb` to ensure that CH340N is detected by the operating system. Use the `dmesg` command to find the path to the serial interface. The [Makefile](https://github.com/dilshan/24ch-usb-high-voltage-driver/blob/main/firmware/Makefile) assumes the module is mapped to `/dev/ttyUSB0`; if it is not, update the `FLASHDEV` variable in the Makefile with the correct path.
+- Run `lsusb` to ensure that CH340N is detected by the operating system. Use the `dmesg` command to find the path to the serial interface. The [Makefile](https://github.com/dilshan/24ch-usb-high-voltage-driver/blob/main/firmware/Makefile) assumes the module is mapped to `/dev/ttyUSB0`; if it is not, update the `FLASHDEV` variable in the [Makefile](https://github.com/dilshan/24ch-usb-high-voltage-driver/blob/main/firmware/Makefile) with the correct path.
 [[ch340-lsusb.png]]
 
 - Type `make flash` in your build environment. If everything is set up correctly, the programmer will be ready for the next power cycle of the STC15W201S MCU.
